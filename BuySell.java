@@ -5,7 +5,7 @@ public class BuySell{
 
     }
     static int buySellStock(int[] prices){
-        int maxprofit=Integer.MIN_VALUE;
+        int maxprofit=0;
         int minprice = Integer.MAX_VALUE;
         for(int price : prices ){
             if(price < minprice){
