@@ -7,7 +7,6 @@ public class SubarraySum {
     }
     static int subarraySum(int[] arr){
         //kadanes algo 
-        //subarray sum = k;
         int sum = Integer.MIN_VALUE;
         int maxsum=0;
         for(int right=0;right<arr.length;right++){

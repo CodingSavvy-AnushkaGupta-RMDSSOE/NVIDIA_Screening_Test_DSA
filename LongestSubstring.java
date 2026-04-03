@@ -22,4 +22,19 @@ public class LongestSubstring {
         }
         return maxlength;
     }
+    /*static int longestSubstringWithoutReatingCharacters (String str){
+        //sliding window 
+        HashMap<Character , Integer> map=new HashMap<>();
+        int left=0;
+        int maxlen=Integer.MIN_VALUE;
+        for(int right=0;right<str.length();right++){
+            char ch = str.charAt(right);
+            if(!map.containsKey(ch)){
+                left=Math.max(left , map.get(ch)+1);
+            }
+                map.put(ch, right);
+                maxlen=Math.max(maxlen,right-left+1);
+        }
+        return maxlen;
+    }*/
 }
